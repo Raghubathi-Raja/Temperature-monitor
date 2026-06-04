@@ -1,0 +1,21 @@
+
+### LabVIEW ###
+# Libraries
+*.lvlibp
+*.llb
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+
+# Metadata
+*.aliases
+*.lvlps
+.cache/
+
+# End of https://www.toptal.com/developers/gitignore/api/labview
